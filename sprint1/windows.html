@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprint 1 · Instal·lació i configuració inicial (Windows 11)</title>
+<link rel="stylesheet" href="../css/estils.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="hero-nav">
+    <a href="../index.html">Portada</a>
+    <a href="../sprints.html">Índex de sprints</a>
+    <a href="https://github.com/" target="_blank" rel="noopener">Codi a GitHub ↗</a>
+  </nav>
+  <div class="hero-titol">
+    <p class="miguetes"><a href="../index.html">Portada</a> / <a href="../windows.html">Windows 11</a> / Sprint 1</p>
+    <h1>Sprint 1 · Instal·lació i configuració inicial</h1>
+    <p class="subtitol">Índex d'apartats d'aquest sprint: Windows 11</p>
+  </div>
+</header>
+
+<main class="contenidor">
+  <section class="panell">
+    <a id="index-apartats"></a>
+
+    <div class="resum-sprint">
+      <div class="dada"><strong>8</strong><span>apartats</span></div>
+      <div class="dada"><strong>1</strong><span>sistema: Windows 11</span></div>
+      <div class="dada"><strong>VirtualBox</strong><span>entorn de treball</span></div>
+    </div>
+
+    <p class="titol-index">Índex d'apartats</p>
+    <div class="rejilla-targetes quatre-cols">
+
+      <a class="targeta" href="#instalacio-so">
+        <div class="targeta-cap"><div class="icona">💿</div><span class="numero">1</span></div>
+        <h3>Instal·lació SO</h3>
+        <p>Instal·lació de Windows 11 →</p>
+      </a>
+
+      <a class="targeta" href="#punts-restauracio">
+        <div class="targeta-cap"><div class="icona">🕘</div><span class="numero">2</span></div>
+        <h3>Punts de restauració</h3>
+        <p>Punts de restauració de Windows →</p>
+      </a>
+
+      <a class="targeta" href="#particions">
+        <div class="targeta-cap"><div class="icona">🗂️</div><span class="numero">3</span></div>
+        <h3>Particions</h3>
+        <p>Gestió de particions →</p>
+      </a>
+
+      <a class="targeta" href="#virtualitzacio">
+        <div class="targeta-cap"><div class="icona">🖥️</div><span class="numero">4</span></div>
+        <h3>Virtualització</h3>
+        <p>Creació de la VM a VirtualBox →</p>
+      </a>
+
+      <a class="targeta" href="#gestors-arrencada">
+        <div class="targeta-cap"><div class="icona">🚀</div><span class="numero">5</span></div>
+        <h3>Gestors d'arrencada</h3>
+        <p>Gestor d'arrencada de Windows →</p>
+      </a>
+
+      <a class="targeta" href="#xarxa-basica">
+        <div class="targeta-cap"><div class="icona">🌐</div><span class="numero">6</span></div>
+        <h3>Xarxa bàsica</h3>
+        <p>Adreça IP i comprovació amb ping →</p>
+      </a>
+
+      <a class="targeta" href="#comandes-generals">
+        <div class="targeta-cap"><div class="icona">⌨️</div><span class="numero">7</span></div>
+        <h3>Comandes generals</h3>
+        <p>Moure's pel terminal →</p>
+      </a>
+
+      <a class="targeta" href="#instalacions-aplicacions">
+        <div class="targeta-cap"><div class="icona">📦</div><span class="numero">8</span></div>
+        <h3>Instal·lacions d'aplicacions</h3>
+        <p>Instal·lació de programari →</p>
+      </a>
+
+    </div>
+
+    <!-- ===================== 1. INSTAL·LACIÓ DEL SISTEMA OPERATIU ===================== -->
+    <article class="apartat" id="instalacio-so">
+      <h2><span class="num">1</span>Instal·lació del sistema operatiu</h2>
+      <p class="intro">Instal·lació de Windows 11 en una màquina virtual de VirtualBox, arrencant des de la imatge ISO.</p>
+      <h3 class="sub-so"><span class="etiqueta-so windows">WINDOWS 11</span> Instal·lació de Windows 11</h3>
+      <ul>
+        <li>Arrencar la màquina virtual des de la imatge ISO de Windows 11.</li>
+        <li>Triar com a destí la partició de 30 GB i deixar la resta del disc sense assignar.</li>
+      </ul>
+
+      <div class="galeria una">
+        <figure>
+          <a href="../img/win_captura7.png" target="_blank" rel="noopener"><img src="../img/win_captura7.png" alt="Configuració de Windows 11 Pro un cop acabada la instal·lació" loading="lazy"></a>
+          <figcaption><strong>Resultat</strong>Windows 11 Pro funcionant a la màquina virtual.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 2. PUNTS DE RESTAURACIÓ ===================== -->
+    <article class="apartat" id="punts-restauracio">
+      <h2><span class="num">2</span>Punts de restauració</h2>
+      <p class="intro">Guardar l'estat del sistema abans d'un canvi per poder tornar enrere si alguna cosa falla.</p>
+      <h3 class="sub-so"><span class="etiqueta-so windows">WINDOWS 11</span> Restaurar el sistema</h3>
+      <p>A Windows s'activa la <strong>protecció del sistema</strong> al disc C: i es crea un punt de restauració anomenat «Abans de Chrome». Després d'instal·lar Google Chrome, es restaura el sistema a aquell punt.</p>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/win_captura26.png" target="_blank" rel="noopener"><img src="../img/win_captura26.png" alt="Missatge de Windows que confirma que el punt de restauració s'ha creat correctament" loading="lazy"></a>
+          <figcaption><strong>Punt creat</strong>Punt de restauració «Abans de Chrome» creat al disc C:.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura28.png" target="_blank" rel="noopener"><img src="../img/win_captura28.png" alt="Restaurar sistema mostrant Google Chrome a la llista de programes que s'eliminaran" loading="lazy"></a>
+          <figcaption><strong>Programes afectats</strong>Chrome apareix a la llista de programes que s'eliminaran.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura30.png" target="_blank" rel="noopener"><img src="../img/win_captura30.png" alt="Cerca de Chrome al menú d'inici sense cap aplicació instal·lada" loading="lazy"></a>
+          <figcaption><strong>Resultat</strong>Després de restaurar, Chrome ja no hi és.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 3. PARTICIONS ===================== -->
+    <article class="apartat" id="particions">
+      <h2><span class="num">3</span>Particions</h2>
+      <p class="intro">Durant la instal·lació de Windows s'ha creat una partició de 30 GB per al sistema i s'han deixat 20 GB sense assignar, que després s'han convertit en la unitat de dades.</p>
+      <h3 class="sub-so"><span class="etiqueta-so windows">WINDOWS 11</span> Gestió de particions</h3>
+      <table class="taula-dades">
+        <thead>
+          <tr><th>Partició</th><th>Sistema d'arxius</th><th>Lletra</th><th>Mida</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Partició del sistema</td><td>—</td><td>—</td><td>200 MB</td></tr>
+          <tr><td>Windows</td><td>NTFS</td><td><code>C:</code></td><td>29,22 GB</td></tr>
+          <tr><td>Partició del sistema</td><td>—</td><td>—</td><td>793 MB</td></tr>
+          <tr><td>DADES</td><td>NTFS</td><td><code>D:</code></td><td>19,79 GB</td></tr>
+        </tbody>
+      </table>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/win_captura5.png" target="_blank" rel="noopener"><img src="../img/win_captura5.png" alt="Instal·lador de Windows 11 amb la partició principal de 30 GB i 19,8 GB sense assignar" loading="lazy"></a>
+          <figcaption><strong>Partició de Windows</strong>Partició principal de 30 GB i espai sense assignar.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura6.png" target="_blank" rel="noopener"><img src="../img/win_captura6.png" alt="Administració de discos amb la unitat C: i la unitat DADES (D:)" loading="lazy"></a>
+          <figcaption><strong>Administració de discos</strong>Unitats <code>C:</code> i <code>D:</code> (DADES).</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 4. VIRTUALITZACIÓ ===================== -->
+    <article class="apartat" id="virtualitzacio">
+      <h2><span class="num">4</span>Virtualització</h2>
+      <p class="intro">Creació de la màquina virtual a VirtualBox amb la imatge ISO de Windows 11.</p>
+      <span class="etiqueta-so windows">WINDOWS 11</span>
+
+      <ul class="xips">
+        <li><strong>Programari:</strong> VirtualBox</li>
+        <li><strong>Disc dur:</strong> VDI de 50 GB</li>
+        <li><strong>CPU:</strong> 2</li>
+        <li><strong>Xarxa:</strong> NAT</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/win_captura2.png" target="_blank" rel="noopener"><img src="../img/win_captura2.png" alt="Assistent de màquina virtual nova a VirtualBox amb nom i imatge ISO de Windows 11" loading="lazy"></a>
+          <figcaption><strong>Nom i imatge ISO</strong>Nom de la màquina i ISO de Windows 11.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Windows2.png" target="_blank" rel="noopener"><img src="../img/Windows2.png" alt="Configuració de memòria base i processadors" loading="lazy"></a>
+          <figcaption><strong>Maquinari</strong>Memòria base i nombre de CPU.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura1.png" target="_blank" rel="noopener"><img src="../img/win_captura1.png" alt="Creació del disc dur virtual de 50 GB" loading="lazy"></a>
+          <figcaption><strong>Disc dur virtual</strong>Disc VDI de 50 GB.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura3.png" target="_blank" rel="noopener"><img src="../img/win_captura3.png" alt="Paràmetres de xarxa de la màquina amb l'adaptador 1 en mode NAT" loading="lazy"></a>
+          <figcaption><strong>Xarxa</strong>Adaptador 1 habilitat i en mode NAT.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 5. GESTORS D'ARRENCADA ===================== -->
+    <article class="apartat" id="gestors-arrencada">
+      <h2><span class="num">5</span>Gestors d'arrencada</h2>
+      <p class="intro">Revisió del gestor d'arrencada de Windows.</p>
+      <span class="etiqueta-so windows">WINDOWS 11</span>
+
+      <div class="pendent">
+        <span class="etiqueta-so windows">PENDENT</span>
+        <span>Falta afegir l'explicació i les captures del gestor d'arrencada a Windows.</span>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 6. XARXA BÀSICA ===================== -->
+    <article class="apartat" id="xarxa-basica">
+      <h2><span class="num">6</span>Xarxa bàsica</h2>
+      <p class="intro">Comprovació de l'adreça IP de la màquina i de la connexió a Internet.</p>
+      <span class="etiqueta-so windows">WINDOWS 11</span>
+
+      <div class="comanda"><span class="p">PS&gt;</span> ipconfig</div>
+      <div class="comanda"><span class="p">PS&gt;</span> ping google.com</div>
+      <div class="comanda"><span class="p">PS&gt;</span> ping 8.8.8.8</div>
+
+      <ul class="xips">
+        <li><strong>Adaptador:</strong> Ethernet</li>
+        <li><strong>IP:</strong> 10.0.2.15</li>
+        <li><strong>Ping:</strong> 4 paquets, 0% perduts</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/win_captura31.png" target="_blank" rel="noopener"><img src="../img/win_captura31.png" alt="Sortida de les comandes ipconfig i ping a google.com" loading="lazy"></a>
+          <figcaption><strong>ipconfig i ping google.com</strong>Adreça IP i comprovació de la connexió amb el nom.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura32.png" target="_blank" rel="noopener"><img src="../img/win_captura32.png" alt="Sortida de la comanda ping a 8.8.8.8" loading="lazy"></a>
+          <figcaption><strong>ping 8.8.8.8</strong>Comprovació de la connexió amb una adreça IP.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 7. COMANDES GENERALS ===================== -->
+    <article class="apartat" id="comandes-generals">
+      <h2><span class="num">7</span>Comandes generals</h2>
+      <p class="intro">Comandes bàsiques per moure's pel sistema i gestionar fitxers i carpetes.</p>
+      <span class="etiqueta-so windows">WINDOWS 11</span>
+
+      <ul class="xips">
+        <li><code>cd</code></li>
+        <li><code>mkdir</code></li>
+        <li><code>echo</code></li>
+        <li><code>dir</code></li>
+        <li><code>copy</code></li>
+        <li><code>move</code></li>
+        <li><code>ren</code></li>
+        <li><code>tree /f</code></li>
+        <li><code>del</code></li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/win_captura16.png" target="_blank" rel="noopener"><img src="../img/win_captura16.png" alt="PowerShell amb les comandes mkdir i cd" loading="lazy"></a>
+          <figcaption><strong>Crear i entrar a una carpeta</strong><code>mkdir practica</code> i <code>cd practica</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura17.png" target="_blank" rel="noopener"><img src="../img/win_captura17.png" alt="PowerShell amb les comandes echo i dir" loading="lazy"></a>
+          <figcaption><strong>Crear un fitxer</strong><code>echo hola &gt; nota.txt</code> i <code>dir</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura18.png" target="_blank" rel="noopener"><img src="../img/win_captura18.png" alt="PowerShell amb les comandes copy i dir" loading="lazy"></a>
+          <figcaption><strong>Copiar un fitxer</strong><code>copy nota.txt copia.txt</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura19.png" target="_blank" rel="noopener"><img src="../img/win_captura19.png" alt="PowerShell amb les comandes mkdir i move" loading="lazy"></a>
+          <figcaption><strong>Crear una carpeta i moure un fitxer</strong><code>mkdir arxiu</code> i <code>move copia.txt arxiu</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura20.png" target="_blank" rel="noopener"><img src="../img/win_captura20.png" alt="PowerShell amb les comandes ren i dir" loading="lazy"></a>
+          <figcaption><strong>Reanomenar</strong><code>ren</code> sobre un fitxer i una carpeta.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura21.png" target="_blank" rel="noopener"><img src="../img/win_captura21.png" alt="PowerShell entrant a la carpeta backup i tornant enrere" loading="lazy"></a>
+          <figcaption><strong>Moure's entre carpetes</strong><code>cd .\backup\</code>, <code>dir</code> i <code>cd..</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura22.png" target="_blank" rel="noopener"><img src="../img/win_captura22.png" alt="Sortida de la comanda tree /f" loading="lazy"></a>
+          <figcaption><strong>Arbre de carpetes</strong><code>tree /f</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/win_captura23.png" target="_blank" rel="noopener"><img src="../img/win_captura23.png" alt="PowerShell amb les comandes del i dir" loading="lazy"></a>
+          <figcaption><strong>Esborrar un fitxer</strong><code>del notes.txt</code> i <code>dir</code>.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <!-- ===================== 8. INSTAL·LACIONS D'APLICACIONS ===================== -->
+    <article class="apartat" id="instalacions-aplicacions">
+      <h2><span class="num">8</span>Instal·lacions d'aplicacions</h2>
+      <p class="intro">Instal·lació de programari a Windows.</p>
+      <span class="etiqueta-so windows">WINDOWS 11</span>
+
+      <ul class="xips">
+        <li><strong>Aplicació:</strong> Google Chrome</li>
+        <li><strong>Origen:</strong> web oficial de Google</li>
+      </ul>
+
+      <div class="galeria una">
+        <figure>
+          <a href="../img/win_captura27.png" target="_blank" rel="noopener"><img src="../img/win_captura27.png" alt="Google Chrome obert a Windows després d'instal·lar-lo" loading="lazy"></a>
+          <figcaption><strong>Chrome instal·lat</strong>Google Chrome instal·lat i obert.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+  </section>
+</main>
+
+<footer class="peu">
+  <p class="peu-llicencia">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="license noopener">
+      <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Llicència Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0" width="88" height="31">
+    </a>
+    <span>Contingut sota llicència <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a></span>
+  </p>
+  <p class="autoria">Autor/a: <strong>Àlex Altés Llop</strong> · Pràctica 0 · Sistemes Operatius (ISOPJ1)</p>
+</footer>
+
+</body>
+</html>
