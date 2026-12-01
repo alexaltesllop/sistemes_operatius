@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprint 2 · Gestió de programari i usuaris (Ubuntu)</title>
+<link rel="stylesheet" href="../css/estils.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="hero-nav">
+    <a href="../index.html">Portada</a>
+    <a href="../sprints.html">Índex de sprints</a>
+    <a href="https://github.com/" target="_blank" rel="noopener">Codi a GitHub ↗</a>
+  </nav>
+  <div class="hero-titol">
+    <p class="miguetes"><a href="../index.html">Portada</a> / <a href="../ubuntu.html">Ubuntu</a> / Sprint 2</p>
+    <h1>Sprint 2 · Gestió de programari i usuaris</h1>
+    <p class="subtitol">Índex d'apartats d'aquest sprint: Ubuntu</p>
+  </div>
+</header>
+
+<main class="contenidor">
+  <section class="panell">
+    <a id="index-apartats"></a>
+
+    <div class="resum-sprint">
+      <div class="dada"><strong>4</strong><span>pràctiques</span></div>
+      <div class="dada"><strong>27</strong><span>apartats</span></div>
+      <div class="dada"><strong>1</strong><span>sistema: Ubuntu</span></div>
+      <div class="dada"><strong>VirtualBox</strong><span>entorn de treball</span></div>
+    </div>
+
+    <p class="titol-index">Pràctica 1 · Gestió de processos</p>
+    <div class="rejilla-targetes quatre-cols">
+
+      <a class="targeta" href="#proc-n0">
+        <div class="targeta-cap"><div class="icona">🗃️</div><span class="numero">1</span></div>
+        <h3>Nivell 0</h3>
+        <p>Preparar el cas</p>
+      </a>
+
+      <a class="targeta" href="#proc-n1">
+        <div class="targeta-cap"><div class="icona">🔍</div><span class="numero">2</span></div>
+        <h3>Nivell 1</h3>
+        <p>Reconeixement</p>
+      </a>
+
+      <a class="targeta" href="#proc-n2">
+        <div class="targeta-cap"><div class="icona">📊</div><span class="numero">3</span></div>
+        <h3>Nivell 2</h3>
+        <p>Qui consumeix més?</p>
+      </a>
+
+      <a class="targeta" href="#proc-n3">
+        <div class="targeta-cap"><div class="icona">🕵️</div><span class="numero">4</span></div>
+        <h3>Nivell 3</h3>
+        <p>Interrogatori amb ps</p>
+      </a>
+
+      <a class="targeta" href="#proc-n4">
+        <div class="targeta-cap"><div class="icona">📥</div><span class="numero">5</span></div>
+        <h3>Nivell 4</h3>
+        <p>Descàrrega en segon pla</p>
+      </a>
+
+      <a class="targeta" href="#proc-n5">
+        <div class="targeta-cap"><div class="icona">⚡</div><span class="numero">6</span></div>
+        <h3>Nivell 5</h3>
+        <p>Prioritat a la descàrrega</p>
+      </a>
+
+      <a class="targeta" href="#proc-n6">
+        <div class="targeta-cap"><div class="icona">🎯</div><span class="numero">7</span></div>
+        <h3>Nivell 6</h3>
+        <p>Neutralitzar</p>
+      </a>
+
+      <a class="targeta" href="#proc-n7">
+        <div class="targeta-cap"><div class="icona">💾</div><span class="numero">8</span></div>
+        <h3>Nivell 7</h3>
+        <p>Que no es perdi</p>
+      </a>
+
+    </div>
+
+    <p class="titol-index">Pràctica 2 · Recuperació de fitxers després d’un formateig</p>
+    <div class="rejilla-targetes quatre-cols">
+
+      <a class="targeta" href="#rec-n0">
+        <div class="targeta-cap"><div class="icona">🧰</div><span class="numero">1</span></div>
+        <h3>Nivell 0</h3>
+        <p>Preparar-ho tot</p>
+      </a>
+
+      <a class="targeta" href="#rec-n1">
+        <div class="targeta-cap"><div class="icona">💿</div><span class="numero">2</span></div>
+        <h3>Nivell 1</h3>
+        <p>El disc virtual</p>
+      </a>
+
+      <a class="targeta" href="#rec-n2">
+        <div class="targeta-cap"><div class="icona">📁</div><span class="numero">3</span></div>
+        <h3>Nivell 2</h3>
+        <p>Formatar i desar</p>
+      </a>
+
+      <a class="targeta" href="#rec-n3">
+        <div class="targeta-cap"><div class="icona">🧹</div><span class="numero">4</span></div>
+        <h3>Nivell 3</h3>
+        <p>Alt nivell</p>
+      </a>
+
+      <a class="targeta" href="#rec-n4">
+        <div class="targeta-cap"><div class="icona">♻️</div><span class="numero">5</span></div>
+        <h3>Nivell 4</h3>
+        <p>Recuperar</p>
+      </a>
+
+      <a class="targeta" href="#rec-n5">
+        <div class="targeta-cap"><div class="icona">🕳️</div><span class="numero">6</span></div>
+        <h3>Nivell 5</h3>
+        <p>Baix nivell</p>
+      </a>
+
+    </div>
+
+    <p class="titol-index">Pràctica 3 · El disc de radiologia</p>
+    <div class="rejilla-targetes quatre-cols">
+
+      <a class="targeta" href="#rad-p">
+        <div class="targeta-cap"><div class="icona">📐</div><span class="numero">1</span></div>
+        <h3>Preguntes</h3>
+        <p>Sectors i blocs</p>
+      </a>
+
+      <a class="targeta" href="#rad-n0">
+        <div class="targeta-cap"><div class="icona">🪓</div><span class="numero">2</span></div>
+        <h3>Nivell 0</h3>
+        <p>La meitat lliure</p>
+      </a>
+
+      <a class="targeta" href="#rad-n1">
+        <div class="targeta-cap"><div class="icona">🧱</div><span class="numero">3</span></div>
+        <h3>Nivell 1</h3>
+        <p>NTFS amb 64 KiB</p>
+      </a>
+
+      <a class="targeta" href="#rad-n2">
+        <div class="targeta-cap"><div class="icona">🔌</div><span class="numero">4</span></div>
+        <h3>Nivell 2</h3>
+        <p>Muntar i comprovar</p>
+      </a>
+
+      <a class="targeta" href="#rad-n3">
+        <div class="targeta-cap"><div class="icona">📌</div><span class="numero">5</span></div>
+        <h3>Nivell 3</h3>
+        <p>Muntatge definitiu</p>
+      </a>
+
+      <a class="targeta" href="#rad-n4">
+        <div class="targeta-cap"><div class="icona">🔁</div><span class="numero">6</span></div>
+        <h3>Nivell 4</h3>
+        <p>Reinici i prova</p>
+      </a>
+
+    </div>
+
+    <p class="titol-index">Pràctica 4 · Còpies de seguretat i automatització</p>
+    <div class="rejilla-targetes quatre-cols">
+
+      <a class="targeta" href="#cop-n0">
+        <div class="targeta-cap"><div class="icona">🗄️</div><span class="numero">1</span></div>
+        <h3>Nivell 0</h3>
+        <p>Preparar l’arxiu</p>
+      </a>
+
+      <a class="targeta" href="#cop-s1">
+        <div class="targeta-cap"><div class="icona">🔑</div><span class="numero">2</span></div>
+        <h3>Sala 1</h3>
+        <p>cp</p>
+      </a>
+
+      <a class="targeta" href="#cop-s2">
+        <div class="targeta-cap"><div class="icona">🔄</div><span class="numero">3</span></div>
+        <h3>Sala 2</h3>
+        <p>rsync</p>
+      </a>
+
+      <a class="targeta" href="#cop-s3">
+        <div class="targeta-cap"><div class="icona">💽</div><span class="numero">4</span></div>
+        <h3>Sala 3</h3>
+        <p>dd</p>
+      </a>
+
+      <a class="targeta" href="#cop-s4">
+        <div class="targeta-cap"><div class="icona">🖥️</div><span class="numero">5</span></div>
+        <h3>Sala 4</h3>
+        <p>Déjà Dup</p>
+      </a>
+
+      <a class="targeta" href="#cop-s5">
+        <div class="targeta-cap"><div class="icona">⏰</div><span class="numero">6</span></div>
+        <h3>Sala 5</h3>
+        <p>cron</p>
+      </a>
+
+      <a class="targeta" href="#cop-s6">
+        <div class="targeta-cap"><div class="icona">🌙</div><span class="numero">7</span></div>
+        <h3>Sala 6</h3>
+        <p>anacron</p>
+      </a>
+
+    </div>
+
+    <div class="cap-practica"><span class="etiqueta-so ubuntu">PRÀCTICA 1</span><div><h2>Pràctica 1 · Gestió de processos</h2><p>El servidor va lent · 8 nivells</p></div></div>
+
+    <article class="apartat" id="proc-n0">
+      <h2><span class="num">0</span>Nivell 0</h2>
+      <p class="intro">Preparació per a la realització del cas</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Preparació</h3>
+      <ul>
+        <li>Crear la <strong>carpeta de la missió</strong> i <strong>els cinc scripts</strong>.</li>
+        <li>Preparar <strong>minador</strong> (gasta CPU sense parar) i <strong>espia</strong> (procés que no es pot tancar fàcilment).</li>
+        <li>Afegir <strong>backup_nocturn</strong> (còpia legítima) i <strong>descarrega.sh</strong> (descàrrega urgent del cap).</li>
+        <li>Crear <strong>sospitosos.sh</strong> per engegar el sabotatge i aprendre els <strong>permisos d’execució</strong>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt1.png" target="_blank" rel="noopener"><img src="../img/Punt1.png" alt="Terminal amb ls -l dels cinc scripts amb permís d’execució i el missatge «Fet. El servidor comença a anar lent...»" loading="lazy"></a>
+          <figcaption><strong>Captura 1</strong>Els cinc fitxers amb la <code>x</code> i l’engegada del sabotatge.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n1">
+      <h2><span class="num">1</span>Nivell 1</h2>
+      <p class="intro">Reconeixement dels processos</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Reconeixement</h3>
+      <ul>
+        <li><strong>Llista</strong> tots els processos que s’estan executant.</li>
+        <li><strong>Identifica</strong> quins pertanyen al <strong>teu usuari</strong>.</li>
+        <li><strong>Detecta</strong> els processos amb comportament o noms <strong>sospitosos</strong> a l’arbre amb <code>pstree</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt2_23.png" target="_blank" rel="noopener"><img src="../img/Punt2_23.png" alt="Terminal amb echo $$, ps i ps -A | wc -l" loading="lazy"></a>
+          <figcaption><strong>Passos 1–3</strong>PID de la shell, processos del terminal i recompte del sistema.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_2.png" target="_blank" rel="noopener"><img src="../img/Punt2_2.png" alt="Sortida de pstree -p $USER, part 1 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 1/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_3.png" target="_blank" rel="noopener"><img src="../img/Punt2_3.png" alt="Sortida de pstree -p $USER, part 2 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 2/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_4.png" target="_blank" rel="noopener"><img src="../img/Punt2_4.png" alt="Sortida de pstree -p $USER, part 3 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 3/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_5.png" target="_blank" rel="noopener"><img src="../img/Punt2_5.png" alt="Sortida de pstree -p $USER, part 4 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 4/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_6.png" target="_blank" rel="noopener"><img src="../img/Punt2_6.png" alt="Sortida de pstree -p $USER, part 5 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 5/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_7.png" target="_blank" rel="noopener"><img src="../img/Punt2_7.png" alt="Sortida de pstree -p $USER, part 6 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 6/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_8.png" target="_blank" rel="noopener"><img src="../img/Punt2_8.png" alt="Sortida de pstree -p $USER, part 7 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 7/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_9.png" target="_blank" rel="noopener"><img src="../img/Punt2_9.png" alt="Sortida de pstree -p $USER, part 8 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 8/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_10.png" target="_blank" rel="noopener"><img src="../img/Punt2_10.png" alt="Sortida de pstree -p $USER, part 9 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 9/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_11.png" target="_blank" rel="noopener"><img src="../img/Punt2_11.png" alt="Sortida de pstree -p $USER, part 10 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 10/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_13.png" target="_blank" rel="noopener"><img src="../img/Punt2_13.png" alt="Sortida de pstree -p $USER, part 11 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 11/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_14.png" target="_blank" rel="noopener"><img src="../img/Punt2_14.png" alt="Sortida de pstree -p $USER, part 12 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 12/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_15.png" target="_blank" rel="noopener"><img src="../img/Punt2_15.png" alt="Sortida de pstree -p $USER, part 13 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 13/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_16.png" target="_blank" rel="noopener"><img src="../img/Punt2_16.png" alt="Sortida de pstree -p $USER, part 14 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 14/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_17.png" target="_blank" rel="noopener"><img src="../img/Punt2_17.png" alt="Sortida de pstree -p $USER, part 15 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 15/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_18.png" target="_blank" rel="noopener"><img src="../img/Punt2_18.png" alt="Sortida de pstree -p $USER, part 16 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 16/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_19.png" target="_blank" rel="noopener"><img src="../img/Punt2_19.png" alt="Sortida de pstree -p $USER, part 17 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 17/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_20.png" target="_blank" rel="noopener"><img src="../img/Punt2_20.png" alt="Sortida de pstree -p $USER, part 18 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 18/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_21.png" target="_blank" rel="noopener"><img src="../img/Punt2_21.png" alt="Sortida de pstree -p $USER, part 19 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 19/20</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt2_22.png" target="_blank" rel="noopener"><img src="../img/Punt2_22.png" alt="Sortida de pstree -p $USER, part 20 de 20" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>pstree -p $USER · part 20/20</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n2">
+      <h2><span class="num">2</span>Nivell 2</h2>
+      <p class="intro">Qui consumeix més?</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Consumidor</h3>
+      <ul>
+        <li><strong>Mostra</strong> els processos ordenats per ús de <strong>CPU</strong>.</li>
+        <li><strong>Comprova</strong> quins gasten més <strong>memòria</strong>.</li>
+        <li><strong>Identifica</strong> el procés que <strong>consumeix</strong> més recursos.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt3.png" target="_blank" rel="noopener"><img src="../img/Punt3.png" alt="top ordenat per CPU amb els dos minador a dalt de tot" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong><code>top</code> ordenat per CPU.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n3">
+      <h2><span class="num">3</span>Nivell 3</h2>
+      <p class="intro">Interrogatori - filtrar amb ps</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Interrogatori</h3>
+      <ul>
+        <li><strong>Filtra</strong> la llista de processos amb <strong>ps</strong> i <strong>grep</strong>.</li>
+        <li><strong>Obtén</strong> el <strong>PID</strong> de cada procés sospitós.</li>
+        <li><strong>Consulta</strong> la informació que <strong>ps</strong> pot donar de cada un.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt4.png" target="_blank" rel="noopener"><img src="../img/Punt4.png" alt="ps aux | grep [m]inador, pgrep minador i pgrep -l" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>Pas 4 · filtrar amb <code>grep</code> i <code>pgrep</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt4_2.png" target="_blank" rel="noopener"><img src="../img/Punt4_2.png" alt="ps -o pid,ppid,user,stat,etime,%cpu,comm -C minador,espia,backup_nocturn" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>Pas 5 · columnes triades amb <code>ps -o</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt4_3.png" target="_blank" rel="noopener"><img src="../img/Punt4_3.png" alt="ps -o pid,comm -p amb el PPID, que mostra systemd" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>Pas 6 · el pare dels sospitosos és <code>systemd</code>.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n4">
+      <h2><span class="num">4</span>Nivell 4</h2>
+      <p class="intro">Descàrrega urgent - primer i segon pla</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Descàrregues</h3>
+      <ul>
+        <li><strong>Executa</strong> la descàrrega en <strong>primer pla</strong>.</li>
+        <li><strong>Pausa-la</strong> i <strong>mou-la</strong> a <strong>segon pla</strong>.</li>
+        <li><strong>Observa</strong> l’efecte en <strong>directe</strong> al segon terminal amb <code>watch</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt5.png" target="_blank" rel="noopener"><img src="../img/Punt5.png" alt="T1 amb Ctrl+Z, jobs -l, bg i fg, i T2 amb el progrés de la descàrrega" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong><code>Ctrl+Z</code>, <code>jobs -l</code>, <code>bg</code> i <code>fg</code> a T1, i el progrés a T2.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n5">
+      <h2><span class="num">5</span>Nivell 5</h2>
+      <p class="intro">Prioritat a la descàrrega</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Prioritat</h3>
+      <ul>
+        <li><strong>Canvia</strong> la prioritat d’un procés amb <strong>renice</strong>.</li>
+        <li><strong>Utilitza sudo</strong> per poder <strong>pujar</strong> la prioritat.</li>
+        <li><strong>Comprova</strong> amb <strong>top</strong> que el valor <strong>NI</strong> ha canviat.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt6.png" target="_blank" rel="noopener"><img src="../img/Punt6.png" alt="renice amb i sense sudo, i top amb la descàrrega a NI -10" loading="lazy"></a>
+          <figcaption><strong>Captura 6</strong><code>renice</code> amb <code>sudo</code> i <code>top</code> amb NI −10.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n6">
+      <h2><span class="num">6</span>Nivell 6</h2>
+      <p class="intro">Neutralitzar els processos</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Neutralitzar</h3>
+      <ul>
+        <li><strong>Atura</strong> els processos amb <strong>kill</strong> i comprova-ho amb <strong>pgrep</strong>.</li>
+        <li><strong>Força</strong> el tancament del procés rebel amb <strong>kill -9</strong>.</li>
+        <li><strong>Pausa</strong> i <strong>reprèn</strong> un procés amb <strong>kill -STOP</strong> i <strong>kill -CONT</strong>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt7.png" target="_blank" rel="noopener"><img src="../img/Punt7.png" alt="renice sense sudo i kill dels minadors" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong>Permís denegat i <code>kill</code> als minadors.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt7_2.png" target="_blank" rel="noopener"><img src="../img/Punt7_2.png" alt="kill dels minadors i de l’espia, que ignora SIGTERM" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong>L’espia ignora <code>SIGTERM</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt7_3.png" target="_blank" rel="noopener"><img src="../img/Punt7_3.png" alt="kill -9 a l’espia" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong><code>kill -9</code> a l’espia.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt7_4.png" target="_blank" rel="noopener"><img src="../img/Punt7_4.png" alt="kill -9 i kill -STOP al backup_nocturn" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong>Backup en pausa amb <code>kill -STOP</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt7_5.png" target="_blank" rel="noopener"><img src="../img/Punt7_5.png" alt="kill -STOP i kill -CONT al backup_nocturn amb ps -o stat" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong>Backup en estat T i després S.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="proc-n7">
+      <h2><span class="num">7</span>Nivell 7</h2>
+      <p class="intro">Que no es perdi</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Persistència</h3>
+      <ul>
+        <li><strong>Executa</strong> la descàrrega amb <strong>nohup</strong> perquè no s’aturi.</li>
+        <li><strong>Comprova</strong> que la descàrrega es <strong>completa</strong>.</li>
+        <li><strong>Neteja</strong> els processos sospitosos amb <strong>pkill</strong>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/Punt8.png" target="_blank" rel="noopener"><img src="../img/Punt8.png" alt="nohup ./descarrega.sh &amp; a T1 i T2 mostrant ubuntu.iso COMPLETADA" loading="lazy"></a>
+          <figcaption><strong>Captura 8</strong><code>nohup</code> a T1 i «COMPLETADA» a T2.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/Punt8_2.png" target="_blank" rel="noopener"><img src="../img/Punt8_2.png" alt="pkill i pgrep -l de neteja sense cap procés" loading="lazy"></a>
+          <figcaption><strong>Neteja</strong><code>pkill</code> i <code>pgrep -l</code> sense resultats.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <div class="cap-practica"><span class="etiqueta-so ubuntu">PRÀCTICA 2</span><div><h2>Pràctica 2 · Recuperació de fitxers després d’un formateig</h2><p>Formateig d’alt i de baix nivell amb photorec · 6 nivells</p></div></div>
+
+    <article class="apartat" id="rec-n0">
+      <h2><span class="num">0</span>Nivell 0</h2>
+      <p class="intro">Instal·lar photorec i preparar la carpeta amb tres fitxers de prova</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Preparació</h3>
+      <ul>
+        <li><strong>Instal·la</strong> <code>testdisk</code>, el paquet que porta <strong>photorec</strong>.</li>
+        <li><strong>Crea</strong> la carpeta <code>~/practica</code> i copia-hi <code>foto.jpg</code> i <code>apunts.pdf</code>.</li>
+        <li><strong>Crea</strong> <code>notes.txt</code> amb <code>echo</code>, recordant una paraula per buscar-la al nivell 4.</li>
+      </ul>
+
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rec-n1">
+      <h2><span class="num">1</span>Nivell 1</h2>
+      <p class="intro">Crear el disc virtual</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Disc virtual</h3>
+      <ul>
+        <li><strong>Crea</strong> <code>disc.img</code>, un fitxer de 200 MB ple de zeros, amb <code>dd</code>.</li>
+        <li><strong>Comprova</strong> que existeix i que fa 200M amb <code>ls -lh</code>.</li>
+      </ul>
+
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rec-n2">
+      <h2><span class="num">2</span>Nivell 2</h2>
+      <p class="intro">Formatar el disc i desar-hi fitxers</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Formateig inicial</h3>
+      <ul>
+        <li><strong>Formata</strong> el disc amb <code>mkfs.ext4</code> i <strong>munta’l</strong> amb <code>mount -o loop</code> a <code>/mnt/prova</code>.</li>
+        <li><strong>Copia</strong> la foto, el PDF i el text al disc.</li>
+        <li><strong>Calcula</strong> l’empremta digital dels originals amb <code>sha256sum</code> i desa-la a <code>originals.sha</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rec_captura1.png" target="_blank" rel="noopener"><img src="../img/rec_captura1.png" alt="cat originals.sha amb els hashes dels tres originals" loading="lazy"></a>
+          <figcaption><strong>Captura 1</strong><code>cat originals.sha</code> amb els hashes dels originals.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rec-n3">
+      <h2><span class="num">3</span>Nivell 3</h2>
+      <p class="intro">Formateig d’alt nivell</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Alt nivell</h3>
+      <ul>
+        <li><strong>Reformata</strong> el disc amb <code>mkfs.ext4 -E nodiscard</code>, sense buidar-ne el contingut.</li>
+        <li><strong>Munta</strong> el disc i comprova que només hi surt <code>lost+found</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rec_captura2.png" target="_blank" rel="noopener"><img src="../img/rec_captura2.png" alt="ls -l /mnt/prova amb només lost+found després del formateig" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>Només <code>lost+found</code> després del formateig.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rec-n4">
+      <h2><span class="num">4</span>Nivell 4</h2>
+      <p class="intro">Recuperar els fitxers</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Recuperació</h3>
+      <ul>
+        <li><strong>Executa</strong> <code>photorec</code> sobre <code>disc.img</code> i mira què ha trobat.</li>
+        <li><strong>Comprova</strong> amb <code>sha256sum</code> que la foto i el PDF recuperats són idèntics als originals.</li>
+        <li><strong>Busca</strong> el text perdut amb <code>strings -e S disc.img | grep</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rec_captura3.png" target="_blank" rel="noopener"><img src="../img/rec_captura3.png" alt="sha256sum dels fitxers recuperats i dels originals, iguals" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong>Hashes recuperats i originals, iguals.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/rec_captura4.png" target="_blank" rel="noopener"><img src="../img/rec_captura4.png" alt="strings -e S disc.img | grep pizza amb la frase trobada" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>La frase trobada dins del disc.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rec-n5">
+      <h2><span class="num">5</span>Nivell 5</h2>
+      <p class="intro">Esborrat de baix nivell</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Baix nivell</h3>
+      <ul>
+        <li><strong>Omple</strong> el disc de zeros amb <code>dd</code> i <code>conv=notrunc</code>.</li>
+        <li><strong>Torna</strong> a executar <code>photorec</code> i comprova que no recupera cap fitxer.</li>
+        <li><strong>Neteja</strong> el disc virtual i les carpetes de recuperació amb <code>rm -rf</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rec_captura5.png" target="_blank" rel="noopener"><img src="../img/rec_captura5.png" alt="ls recup_zeros.1 només amb report.xml i grep sense resultat" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong>Cap fitxer recuperat i el <code>grep</code> sense resultat.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <div class="cap-practica"><span class="etiqueta-so ubuntu">PRÀCTICA 3</span><div><h2>Pràctica 3 · El disc de radiologia</h2><p>Sectors, blocs i una partició NTFS amb clústers de 64 KiB · preguntes i 5 nivells</p></div></div>
+
+    <article class="apartat" id="rad-p">
+      <h2><span class="num">P</span>Preguntes</h2>
+      <p class="intro">Preguntes sobre sectors i blocs</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Sectors i blocs</h3>
+      <ul>
+        <li><strong>Consulta</strong> la mida de sector lògic i físic de <code>/dev/sdb</code> amb <code>lsblk</code>.</li>
+        <li><strong>Comprova</strong> la mida de bloc d’ext4 amb <code>stat -f</code> i <code>tune2fs</code>.</li>
+        <li><strong>Calcula</strong> quants blocs i bytes ocupa un fitxer de 3000 bytes a ext4 i amb clústers de 64 KiB.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rad_captura1.png" target="_blank" rel="noopener"><img src="../img/rad_captura1.png" alt="lsblk amb la mida dels sectors de /dev/sdb" loading="lazy"></a>
+          <figcaption><strong>Captura 1</strong>Mida de sector lògic i físic amb <code>lsblk</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/rad_captura2.png" target="_blank" rel="noopener"><img src="../img/rad_captura2.png" alt="stat -f /var/particio1 amb la mida de bloc 2048" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong><code>stat -f</code> · bloc de 2048 bytes.</figcaption>
+        </figure>
+      </div>
+      <div class="pendent"><span class="etiqueta-so ubuntu">PENDENT</span><div>Captures per pujar:<ul><li><strong>Captura 2</strong> · falta la sortida de <code>sudo tune2fs -l /dev/sdb1 | grep -i bloque</code> → <code>img/rad_captura2_2.png</code></li></ul></div></div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rad-n0">
+      <h2><span class="num">0</span>Nivell 0</h2>
+      <p class="intro">La meitat lliure del disc</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Particionat</h3>
+      <ul>
+        <li><strong>Mira</strong> com està el disc amb <code>fdisk -l</code>.</li>
+        <li><strong>Crea</strong> <code>sdb2</code> a l’espai lliure amb <code>fdisk</code> i canvia’n el tipus a NTFS (7).</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rad_captura3.png" target="_blank" rel="noopener"><img src="../img/rad_captura3.png" alt="fdisk -l /dev/sdb amb sdb1 i sdb2" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong><code>fdisk -l</code> amb <code>sdb1</code> (Linux) i <code>sdb2</code> (HPFS/NTFS/exFAT).</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rad-n1">
+      <h2><span class="num">1</span>Nivell 1</h2>
+      <p class="intro">Una partició NTFS amb clústers de 64 KiB</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Format NTFS</h3>
+      <ul>
+        <li><strong>Instal·la</strong> <code>ntfs-3g</code>.</li>
+        <li><strong>Formata</strong> <code>sdb2</code> amb <code>mkfs.ntfs -f -c 65536 -L radiologia</code>.</li>
+        <li><strong>Comprova</strong> el sistema de fitxers de les dues particions amb <code>lsblk -f</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rad_captura4.png" target="_blank" rel="noopener"><img src="../img/rad_captura4.png" alt="mkfs.ntfs amb clústers de 64 KiB i lsblk -f" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong><code>mkfs.ntfs</code> i <code>lsblk -f /dev/sdb</code>.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rad-n2">
+      <h2><span class="num">2</span>Nivell 2</h2>
+      <p class="intro">Muntar a mà i comprovar el clúster</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Muntatge manual</h3>
+      <ul>
+        <li><strong>Crea</strong> <code>/var/particio2</code> i <strong>munta</strong> la partició amb <code>ntfs-3g</code> i <code>uid</code>/<code>gid</code>.</li>
+        <li><strong>Comprova</strong> que el clúster és de 65536 amb <code>stat -f</code>.</li>
+        <li><strong>Mira</strong> el tipus (<code>fuseblk</code>) i l’espai amb <code>df -hT</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rad_captura5.png" target="_blank" rel="noopener"><img src="../img/rad_captura5.png" alt="stat -f /var/particio2 amb bloc de 65536" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong><code>stat -f</code> · clúster de 65536 bytes.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/rad_captura5_2.png" target="_blank" rel="noopener"><img src="../img/rad_captura5_2.png" alt="df -hT /var/particio2 amb fuseblk" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong><code>df -hT</code> · <code>fuseblk</code> muntada a <code>/var/particio2</code>.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rad-n3">
+      <h2><span class="num">3</span>Nivell 3</h2>
+      <p class="intro">Muntatge definitiu amb /etc/fstab</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> fstab</h3>
+      <ul>
+        <li><strong>Obtén</strong> l’UUID de <code>sdb2</code> amb <code>blkid</code> i fes còpia de <code>/etc/fstab</code>.</li>
+        <li><strong>Afegeix</strong> la línia de <code>sdb2</code> amb el teu UUID i verifica-la amb <code>findmnt --verify</code>.</li>
+        <li><strong>Munta</strong> tot amb <code>mount -a</code> i comprova les dues particions.</li>
+      </ul>
+
+      <div class="pendent"><span class="etiqueta-so ubuntu">PENDENT</span><div>Captures per pujar:<ul><li><strong>Captura 6</strong> · <code>findmnt --verify</code> sense errors, <code>grep particio /etc/fstab</code> amb el UUID de <code>sdb2</code> i <code>df -hT</code> amb les dues particions muntades → <code>img/rad_captura6.png</code></li></ul></div></div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="rad-n4">
+      <h2><span class="num">4</span>Nivell 4</h2>
+      <p class="intro">Reinici i prova del fitxer</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Reinici</h3>
+      <ul>
+        <li><strong>Reinicia</strong> la màquina i comprova que les dues particions es munten soles.</li>
+        <li><strong>Crea</strong> <code>informe.txt</code> de 3000 bytes i copia’l a ext4 i a NTFS.</li>
+        <li><strong>Compara</strong> l’espai ocupat amb <code>du -h</code>: 4.0K a ext4 i 64K a NTFS.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/rad_captura7.png" target="_blank" rel="noopener"><img src="../img/rad_captura7.png" alt="ls -l dels dos informes de 3000 bytes" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong><code>ls -l</code> · 3000 bytes a les dues particions.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/rad_captura7_2.png" target="_blank" rel="noopener"><img src="../img/rad_captura7_2.png" alt="du -h dels dos informes: 4.0K a ext4 i 64K a NTFS" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong><code>du -h</code> · 4.0K a ext4 i 64K a NTFS.</figcaption>
+        </figure>
+      </div>
+      <div class="pendent"><span class="etiqueta-so ubuntu">PENDENT</span><div>Captures per pujar:<ul><li><strong>Captura 7</strong> · falta el <code>df -hT</code> després de reiniciar → <code>img/rad_captura7_3.png</code></li></ul></div></div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <div class="cap-practica"><span class="etiqueta-so ubuntu">PRÀCTICA 4</span><div><h2>Pràctica 4 · Còpies de seguretat i automatització</h2><p>Escape room · L’arxiu perdut · cp, rsync, dd, Déjà Dup, cron i anacron · nivell 0 i 6 sales</p></div></div>
+
+    <article class="apartat" id="cop-n0">
+      <h2><span class="num">0</span>Nivell 0</h2>
+      <p class="intro">Afegir el disc, preparar les còpies i crear la sala</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Preparació</h3>
+      <ul>
+        <li><strong>Afegeix</strong> a VirtualBox un disc nou d’1 GB (<code>disc-copies</code>) i <strong>crea</strong> dues particions amb <code>fdisk</code>: còpies (800 MB) i caixa forta.</li>
+        <li><strong>Formata</strong> les dues en ext4 (etiquetes <code>copies</code> i <code>caixa</code>) i <strong>munta-les</strong> a <code>/mnt/copies</code> i <code>/mnt/caixa</code> amb <code>/etc/fstab</code>.</li>
+        <li><strong>Escriu</strong> <code>crea_sala.sh</code> i <code>desastre.sh</code> a <code>~/escape</code> i prepara la sala amb <code>./crea_sala.sh</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_n0_vbox.png" target="_blank" rel="noopener"><img src="../img/cop_n0_vbox.png" alt="Paràmetres de VirtualBox amb el disc disc-copies.vdi afegit al controlador SATA" loading="lazy"></a>
+          <figcaption><strong>Pas 1</strong>Disc <code>disc-copies.vdi</code> afegit al controlador SATA.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura1.png" target="_blank" rel="noopener"><img src="../img/cop_captura1.png" alt="lsblk -f /dev/sdb amb les particions copies i caixa" loading="lazy"></a>
+          <figcaption><strong>Captura 1</strong><code>lsblk -f</code> del disc nou amb <code>copies</code> i <code>caixa</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura1_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura1_2.png" alt="./crea_sala.sh amb el missatge La sala està a punt" loading="lazy"></a>
+          <figcaption><strong>Captura 1</strong><code>./crea_sala.sh</code> · «La sala està a punt».</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s1">
+      <h2><span class="num">1</span>Sala 1</h2>
+      <p class="intro">La còpia amb cp</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Còpia de fitxers</h3>
+      <ul>
+        <li><strong>Copia</strong> la sala al disc de còpies amb <code>cp -a</code>.</li>
+        <li><strong>Provoca</strong> el desastre 1 (<code>./desastre.sh 1</code>) i comprova que els expedients han desaparegut.</li>
+        <li><strong>Recupera</strong> la carpeta de la còpia i llegeix la clau de la sala 1.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_captura2.png" target="_blank" rel="noopener"><img src="../img/cop_captura2.png" alt="./desastre.sh 1 i ls ~/sala sense la carpeta expedients" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>Desastre 1 i <code>ls ~/sala</code> sense <code>expedients</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura2_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura2_2.png" alt="cat ~/sala/expedients/clau1.txt amb la clau UNA" loading="lazy"></a>
+          <figcaption><strong>Captura 2</strong>Clau de la sala 1.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s2">
+      <h2><span class="num">2</span>Sala 2</h2>
+      <p class="intro">La còpia amb rsync</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Còpia incremental</h3>
+      <ul>
+        <li><strong>Fes</strong> còpies incrementals amb <code>rsync -av</code>: només copia el que canvia.</li>
+        <li><strong>Descobreix</strong> el parany de <code>--delete</code> amb <code>--dry-run</code> després del desastre 2.</li>
+        <li><strong>Recupera</strong> la clau i guarda els fitxers esborrats amb <code>--backup-dir</code>.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_s2_2.png" target="_blank" rel="noopener"><img src="../img/cop_s2_2.png" alt="Segona execució de rsync, que gairebé no copia res" loading="lazy"></a>
+          <figcaption><strong>Pas 2</strong>Segon <code>rsync</code> · còpia incremental.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura3.png" target="_blank" rel="noopener"><img src="../img/cop_captura3.png" alt="rsync --delete --dry-run amb deleting fotos/clau2.txt" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong><code>--dry-run</code> amb <code>deleting fotos/clau2.txt</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura3_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura3_2.png" alt="cat ~/sala/fotos/clau2.txt amb la clau CÒPIA" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong>Clau de la sala 2.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura3_3.png" target="_blank" rel="noopener"><img src="../img/cop_captura3_3.png" alt="ls -R /mnt/copies/esborrats amb cita.txt" loading="lazy"></a>
+          <figcaption><strong>Captura 3</strong>Contingut de <code>/mnt/copies/esborrats</code>.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s3">
+      <h2><span class="num">3</span>Sala 3</h2>
+      <p class="intro">La imatge amb dd</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Imatge de disc</h3>
+      <ul>
+        <li><strong>Fes</strong> una imatge sector a sector de la caixa forta amb <code>dd</code> i comprova-la amb <code>sha256sum</code>.</li>
+        <li><strong>Provoca</strong> el desastre 3, que formata la partició sencera.</li>
+        <li><strong>Restaura</strong> la imatge a sobre de la partició i llegeix la clau de la sala 3.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_s3_dd.png" target="_blank" rel="noopener"><img src="../img/cop_s3_dd.png" alt="dd if=/dev/sdb2 of=/mnt/copies/caixa.img" loading="lazy"></a>
+          <figcaption><strong>Pas 2</strong>Imatge de la partició amb <code>dd</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura4.png" target="_blank" rel="noopener"><img src="../img/cop_captura4.png" alt="sha256sum de la partició i de caixa.img, iguals" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>Els dos hashes iguals.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura4_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura4_2.png" alt="ls /mnt/caixa amb només lost+found" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong><code>ls /mnt/caixa</code> amb només <code>lost+found</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura4_3.png" target="_blank" rel="noopener"><img src="../img/cop_captura4_3.png" alt="cat /mnt/caixa/clau3.txt amb la clau SENSE" loading="lazy"></a>
+          <figcaption><strong>Captura 4</strong>Clau de la sala 3.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s4">
+      <h2><span class="num">4</span>Sala 4</h2>
+      <p class="intro">Còpia completa i incremental amb Déjà Dup</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Programa gràfic</h3>
+      <ul>
+        <li><strong>Instal·la</strong> Déjà Dup i configura una còpia només de <code>~/sala</code> a <code>/mnt/copies/dejadup</code>.</li>
+        <li><strong>Fes</strong> una còpia completa i una d’incremental després de crear <code>segona.txt</code>.</li>
+        <li><strong>Recupera</strong> la clau de la sala 4 després del desastre 4.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_s4_apt.png" target="_blank" rel="noopener"><img src="../img/cop_s4_apt.png" alt="sudo apt install deja-dup" loading="lazy"></a>
+          <figcaption><strong>Pas 1</strong>Instal·lació de <code>deja-dup</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_s4_config.png" target="_blank" rel="noopener"><img src="../img/cop_s4_config.png" alt="Nou respatller de Déjà Dup amb ~/sala i carpeta local" loading="lazy"></a>
+          <figcaption><strong>Pas 4–5</strong>Carpeta a copiar i ubicació.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_s4_pass.png" target="_blank" rel="noopener"><img src="../img/cop_s4_pass.png" alt="Contrasenya de xifratge de la còpia de Déjà Dup" loading="lazy"></a>
+          <figcaption><strong>Pas 6</strong>Contrasenya de xifratge.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura5.png" target="_blank" rel="noopener"><img src="../img/cop_captura5.png" alt="Finestra de Déjà Dup amb la còpia més recent de ~/sala" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong>Déjà Dup amb la còpia feta.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura5_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura5_2.png" alt="Gestor de fitxers amb clau4.txt restaurat a ~/sala/notes" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong><code>clau4.txt</code> recuperat a <code>~/sala/notes</code>.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura5_3.png" target="_blank" rel="noopener"><img src="../img/cop_captura5_3.png" alt="cat ~/sala/notes/clau4.txt amb la clau PROVAR" loading="lazy"></a>
+          <figcaption><strong>Captura 5</strong>Clau de la sala 4.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s5">
+      <h2><span class="num">5</span>Sala 5</h2>
+      <p class="intro">La còpia de cada nit amb cron</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Tasques programades</h3>
+      <ul>
+        <li><strong>Escriu</strong> <code>copia_nit.sh</code> (còpia amb <code>rsync</code> i registre) i prova’l a mà.</li>
+        <li><strong>Programa</strong>’l amb <code>crontab -e</code> cada minut i comprova que cron escriu la clau al registre.</li>
+        <li><strong>Deixa</strong> la tasca definitiva cada nit a les 2 (<code>0 2 * * *</code>).</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_s5_cron.png" target="_blank" rel="noopener"><img src="../img/cop_s5_cron.png" alt="crontab amb la línia cada minut i copies.log amb les primeres còpies" loading="lazy"></a>
+          <figcaption><strong>Pas 11–12</strong>Tasca cada minut i registre.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura6.png" target="_blank" rel="noopener"><img src="../img/cop_captura6.png" alt="cat ~/copies.log amb les còpies i la clau de la sala 5" loading="lazy"></a>
+          <figcaption><strong>Captura 6</strong><code>copies.log</code> amb la clau de la sala 5.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura6_2.png" target="_blank" rel="noopener"><img src="../img/cop_captura6_2.png" alt="crontab -l amb la línia 0 2 * * * copia_nit.sh" loading="lazy"></a>
+          <figcaption><strong>Captura 6</strong><code>crontab -l</code> final, cada nit a les 2.</figcaption>
+        </figure>
+      </div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+    <article class="apartat" id="cop-s6">
+      <h2><span class="num">6</span>Sala 6</h2>
+      <p class="intro">L’informe diari amb anacron</p>
+
+      <h3 class="sub-so"><span class="etiqueta-so ubuntu">UBUNTU</span> Anacron</h3>
+      <ul>
+        <li><strong>Crea</strong> <code>/etc/cron.daily/informe-sala</code> i comprova’l amb <code>run-parts --test</code>.</li>
+        <li><strong>Ajusta</strong> <code>/etc/anacrontab</code>, esborra la marca d’anacron i reinicia.</li>
+        <li><strong>Comprova</strong> l’informe, la marca d’anacron i ajunta les sis claus per formar la frase secreta.</li>
+      </ul>
+
+      <div class="galeria numerada">
+        <figure>
+          <a href="../img/cop_s6_prep.png" target="_blank" rel="noopener"><img src="../img/cop_s6_prep.png" alt="run-parts --test, anacrontab i marca d’anacron" loading="lazy"></a>
+          <figcaption><strong>Pas 5–8</strong><code>run-parts --test</code> i marca d’anacron.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_s6_informe.png" target="_blank" rel="noopener"><img src="../img/cop_s6_informe.png" alt="informe-sala.log després de reiniciar" loading="lazy"></a>
+          <figcaption><strong>Pas 11</strong>Informe després de reiniciar.</figcaption>
+        </figure>
+        <figure>
+          <a href="../img/cop_captura7.png" target="_blank" rel="noopener"><img src="../img/cop_captura7.png" alt="informe-sala.log amb la clau de la sala 6 i la marca d’anacron d’avui" loading="lazy"></a>
+          <figcaption><strong>Captura 7</strong>Informe amb la clau de la sala 6 i marca d’anacron.</figcaption>
+        </figure>
+      </div>
+      <div class="pendent"><span class="etiqueta-so ubuntu">PENDENT</span><div>Captures per pujar:<ul><li><strong>Captura 7</strong> · falta la frase secreta escrita al terminal amb <code>echo</code> (les sis claus juntes) → <code>img/cop_captura7_2.png</code></li></ul></div></div>
+
+      <p class="tornar-index"><a href="#index-apartats">↑ Tornar a l'índex</a></p>
+    </article>
+
+  </section>
+</main>
+
+<footer class="peu">
+  <p class="peu-llicencia">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="license noopener">
+      <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Llicència Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0" width="88" height="31">
+    </a>
+    <span>Contingut sota llicència <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a></span>
+  </p>
+  <p class="autoria">Autor/a: <strong>Àlex Altés Llop</strong> · Pràctica 0 · Sistemes Operatius (ISOPJ1)</p>
+</footer>
+
+</body>
+</html>
